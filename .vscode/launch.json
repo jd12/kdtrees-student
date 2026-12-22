@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run this file",
+      "request": "launch",
+      "mainClass": "${file}",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Click to add points",
+      "request": "launch",
+      "mainClass": "KdTreeVisualizer",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Range search: drag a rectangle",
+      "request": "launch",
+      "mainClass": "RangeSearchVisualizer",
+      "args": "kdtree-test-files/circle100.txt",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Nearest neighbor: move the mouse",
+      "request": "launch",
+      "mainClass": "NearestNeighborVisualizer",
+      "args": "kdtree-test-files/circle100.txt",
+      "console": "integratedTerminal"
+    }
+  ]
+}
